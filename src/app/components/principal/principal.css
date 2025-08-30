@@ -1,0 +1,58 @@
+.card{
+  width: 550px;
+  background-color: #FEF7F7;
+  padding: 1.5rem;
+  border: 4px solid #ba005db0;
+  border-radius: 8px 50px 8px 50px;
+  box-shadow: 10px 5px 5px rgba(0, 0, 0, 0.334);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 10px;
+  
+}
+
+.text--gradient {
+    font-size: 2rem;
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    background: -webkit-linear-gradient(left, #ba005c, #00000000); /*left para ser da esquerda para direita*/
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent; 
+    animation: animate 10s linear infinite;
+}
+
+@keyframes animate {
+    to {
+        background-position-x: -1000px;
+    }
+}
+
+
+.descricao {
+  font-style: italic;
+  color: gray;
+  font-size: small;
+  text-align: center;
+}
+
+.content {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  align-items: center;
+}
+
+.form {
+  width: 70%;
+}
+
+.mat-form-field {
+  width: 100%;
+}
+

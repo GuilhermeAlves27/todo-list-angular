@@ -1,0 +1,37 @@
+<div>
+  <mat-card class="card" appearance="outlined">
+    <div class="header">
+      <mat-card-title class="text--gradient">Lista de tarefas</mat-card-title>
+      <mat-card-subtitle class="descricao"
+        >Clique na tarefa adicionada para marca-la como concluída</mat-card-subtitle
+      >
+    </div>
+
+    <div class="content">
+      <form class="form">
+        <mat-form-field class="mat-form-field">
+          <mat-label>Tarefa</mat-label>
+          <input
+            #campoTarefaRef
+            type="text"
+            class="input"
+            matInput
+            placeholder="Ex. Estudar Angular"
+            (keyup.enter)="adicionarTarefa()"
+          />
+        </mat-form-field>
+      </form>
+  <button matButton="filled" (click)="adicionarTarefa()">Adicionar</button>
+    </div>
+
+  <app-task-list #componenteListaTarefas [listaTarefas]="listaTarefas" (tarefaAlternada)="AlternarTarefa($event)">
+  </app-task-list>
+
+    <app-action-bar
+      (acaoLimparLista)="LimparLista()"
+      (acaoLimparConcluidas)="LimparConcluidas()"
+      (acaoSalvar)="Salvar()"
+    >
+    </app-action-bar>
+  </mat-card>
+</div>
